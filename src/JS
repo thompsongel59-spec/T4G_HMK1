@@ -1,0 +1,39 @@
+// A. Store my name Angela inside a variable and log it to the console.
+const name = "Angela";
+console.log(name);
+
+// B. Store my age 24 years inside a variable and log it to the console.
+const age = 24;
+console.log(age);
+
+// C. Add two numbers and store it in a variable and log it to the console.
+const sum = 10 + 5;
+console.log(sum);
+
+// D. Subtract two numbers and store it in a variable and log it to the console.
+const difference = 20 - 8;
+console.log(difference);
+
+// E. Divide two numbers and store it in a variable and log it to the console.
+const quotient = 20 / 4;
+console.log(quotient);
+
+// F. Multiply two numbers and store it in a variable and log it to the console.
+const product = 6 * 7;
+console.log(product);
+
+// G. Find the remainder of 15%4 and store it in a variable and log it to the console.
+const remainder = 15 % 4;
+console.log(remainder);
+
+// H. Store a boolean value inside a variable and log it to the console.
+const isStudent = true;
+console.log(isStudent);
+
+// I. Set the value of a variable to number and log the type of data it is to the console.
+const numberValue = 42;
+console.log(typeof numberValue);
+
+// J. Set the value of a variable to a string and log the type of data it is to the console.
+const stringValue = "Hello";
+console.log(typeof stringValue);
